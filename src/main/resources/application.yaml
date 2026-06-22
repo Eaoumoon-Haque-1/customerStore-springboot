@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: creatorStore
+
+  #Database Information
+  datasource:
+    url: ${DATABASE_URL}  #jdbc:postgresql://aws-1-ap-northeast-2.pooler.supabase.com:5432/postgres
+    username: ${DATABASE_USERNAME}  #postgres.ergcxaxwezvmzszazmnp
+    password: ${DATABASE_PASSWORD} #rGqFTY1PTReFjrR8
+
+
+  #Hibernate ORM Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
